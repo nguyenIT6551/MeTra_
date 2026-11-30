@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng</title>
+    <link rel="stylesheet" href="Css/index.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col1"><img src="Img/Logo1.jpg" alt=""></div>
+                <div class="col2">
+                    <ul class="menu">
+                        <li><a href="index.html">TRANG CHỦ</a></li>
+                        <li><a href="sanpham.html">MENU</a></li>
+                        <li><a href="giaohang.html">GIAO HÀNG</a></li>
+                        <li><a href="lienhe.html">LIÊN HỆ</a></li>
+                        <li><a href="#">TIN TỨC</a></li>
+                        <li><a href="giohang.html" >GIỎ HÀNG (<span id="cart-count" style="color: red; font-weight: bold;">0</span>)</a></li>
+                        <li><a href="dangnhap.html" id="user-link">ĐĂNG NHẬP</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <p style="background-color: burlywood; color: white; line-height: 40px; padding-left: 10px; ">THÔNG TIN THANH
+            TOÁN</p>
+        <form action="">
+            <div style="grid-column: span 1;">
+                <label>Họ và tên <span style="color: red;">*</span></label>
+                <input type="text" placeholder="Nhập họ và tên">
+            </div>
+            <div style="grid-column: span 1;">
+                <label>Số điện thoại <span style="color: red;">*</span></label>
+                <input type="text" placeholder="Nhập số điện thoại">
+            </div>
+            <div style="grid-column: span 2;">
+                <label>Địa chỉ email <span style="color: red;">*</span></label>
+                <input type="email" placeholder="Nhập địa chỉ Email">
+            </div>
+            <div style="grid-column: span 2;">
+                <label>Địa chỉ <span style="color: red;">*</span></label>
+                <input type="text" placeholder="Nhập địa chỉ nhận hàng">
+            </div>
+        </form>
+        <p style="background-color: burlywood; color: white; line-height: 40px; padding-left: 10px; ">THÔNG TIN ĐƠN HÀNG
+        </p>
+        <div class="cart-buttons" style="margin: 30px 0;">
+            <a href="sanpham.html"><button type="button">Thêm sản phẩm</button></a>
+            <a href="javascript:void(0)" onclick="clearCart()">
+                <button type="button" class="btn-red-cart">Xóa toàn bộ giỏ hàng</button>
+            </a>
+        </div>
+        <table id="cart-table">
+            <thead>
+                <tr>
+                    <th>Sản phẩm</th>
+                    <th>Tên sản phẩm</th>
+                    <th>Số lượng</th>
+                    <th>Đơn giá</th>
+                    <th>Thành tiền</th>
+                    <th>Xóa</th>
+                </tr>
+            </thead>
+            <tbody id="cart-body">
+                <tr>
+                    <td><img src="Img/yeuthich1.jpg" alt=""></td>
+                    <td>Trà nho xanh</td>
+                    <td>2</td>
+                    <td>64.000 </td>
+                    <td>128.000 </td>
+                    <td><a href=""><button>x</button></a></td>
+                </tr>
+            </tbody>
+            <tfoot id="cart-footer">
+                <tr>
+                    <td colspan="5" style="text-align: left; font-weight: bold;">Tạm tính</td>
+                    <td style="text-align: right;">128.000</td>
+                </tr>
+                <tr>
+                    <td colspan="5" style="text-align: left;font-weight: bold;">Giao hàng</td>
+                    <td style="text-align: right;">64.000</td>
+                </tr>
+                <tr>
+                    <td colspan="5" style="text-align: left;font-weight: bold;">Tổng</td>
+                    <td style="text-align: right;">128.000</td>
+                </tr>
+            </tfoot>
+        </table>
+
+    </div>
+    <script src="Js/giohang.js"></script>
+    <footer>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">© 2023 Mê trà.</h3>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">Chính sách giao hàng | Chính sách trả hàng -
+            hoàn tiền | Phương thức thanh toán | Thông tin liên hệ</h3>
+    </footer>
+</body>
+
+</html>

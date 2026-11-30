@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thêm Sản Phẩm - Mê Trà</title>
+    <link rel="stylesheet" href="Css/index.css">
+    <style>
+        .form-container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #f9f9f9;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        .btn-submit {
+            background-color: burlywood;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+
+        .btn-submit:hover {
+            background-color: #a67c52;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col1"><img src="Img/Logo1.jpg" alt="Logo"></div>
+                <div class="col2">
+                    <ul class="menu">
+                        <li><a href="index.html">TRANG CHỦ</a></li>
+                        <li><a href="sanpham.html">MENU</a></li>
+                        <li><a href="giaohang.html">GIAO HÀNG</a></li>
+                        <li><a href="lienhe.html">LIÊN HỆ</a></li>
+                        <li><a href="giohang.html">GIỎ HÀNG (<span id="cart-count"
+                                    style="color: red; font-weight: bold;">0</span>)</a></li>
+                        <li><a href="themsp.html">THÊM SẢN PHẨM</a></li>
+                        <li><a href="dangnhap.html">ĐĂNG NHẬP</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-container">
+            <h2 style="text-align: center;">QUẢN LÝ SẢN PHẨM</h2>
+            <form id="formThemSP">
+                <div class="form-group">
+                    <label>ID Sản phẩm:</label>
+                    <input type="text" id="idSP" placeholder="Ví dụ: sp01" required>
+                </div>
+                <div class="form-group">
+                    <label>Tên sản phẩm:</label>
+                    <input type="text" id="tenSP" placeholder="Nhập tên trà/cafe..." required>
+                </div>
+                <div class="form-group">
+                    <label>Giá sản phẩm:</label>
+                    <input type="number" id="giaSP" placeholder="Ví dụ: 50000" required>
+                </div>
+                <div class="form-group">
+                    <label>Danh mục:</label>
+                    <select id="catSP">
+                        <option value="Trà sữa">Trà sữa</option>
+
+                    </select>
+                </div>
+                <div class="form-group">
+                    <h3>Thêm danh mục mới:</h3>
+                    <div class="row">
+                        <input type="text" id="newCatName" placeholder="Tên danh mục mới..."
+                            style="width: 70%; padding: 8px;">
+                        <button type="button" onclick="addNewCategory()"
+                            style="width: 25%; padding: 8px; background: burlywood; color: white; border: none; cursor: pointer;">Thêm</button>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <ul id="listCategoryAdmin" style="list-style: none; padding: 0;">
+                        </ul>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Số lượng trong kho:</label>
+                    <input type="number" id="soluongSP" placeholder="Ví dụ: 100" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Số lượt xem ban đầu:</label>
+                    <input type="number" id="viewSP" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label>Số lượt bán ban đầu:</label>
+                    <input type="number" id="soldSP" value="0">
+                </div>
+                <div class="form-group">
+                    <label>Ảnh chính (Avatar):</label>
+                    <input type="file" id="anhSP" accept="image/*" required placeholder="Ví dụ: trasua.jpg" required>
+                    <p id="fileNameDisplay" style="font-size: 12px; color: green;"></p>
+                </div>
+
+                <div class="form-group">
+                    <label>Các ảnh chi tiết (cách nhau bởi dấu phẩy):</label>
+                    <input type="file" id="listAnhSP" accept="image/*" multiple placeholder="Ví dụ: sp1_1.jpg, sp1_2.jpg, sp1_3.jpg">
+                    <p id="fileNameDisplay" style="font-size: 12px; color: green;"></p>
+                    <small>Các ảnh này sẽ hiện ở trang Chi tiết sản phẩm.</small>
+                </div>
+                <button type="submit" class="btn-submit">Lưu Sản Phẩm</button>
+            </form>
+        </div>
+
+        <div style="margin-top: 50px;">
+            <h3 style="text-align: center;">DANH SÁCH SẢN PHẨM ĐÃ THÊM</h3>
+            <table border="1" style="width: 100%; border-collapse: collapse; margin-bottom: 50px; text-align: center;">
+                <thead style="background: burlywood; color: white;">
+                    <tr>
+                        <th>ID</th>
+                        <th>Ảnh</th>
+                        <th>Tên sản phẩm</th>
+                        <th>Danh mục</th>
+                        <th>Giá</th>
+                        <th>Số lượng</th>
+                        <th>Lượt xem</th>
+                        <th>Lượt bán</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody id="listSPAdmin"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="Js/giohang.js"></script>
+    <script src="Js/themsp.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+    <link rel="stylesheet" href="Css/index.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col1"><img src="Img/Logo1.jpg" alt=""></div>
+                <div class="col2">
+                    <ul class="menu">
+                        <li><a href="index.html">TRANG CHỦ</a></li>
+                        <li><a href="sanpham.html">MENU</a></li>
+                        <li><a href="giaohang.html">GIAO HÀNG</a></li>
+                        <li><a href="lienhe.html">LIÊN HỆ</a></li>
+                        <li><a href="#">TIN TỨC</a></li>
+                        <li><a href="giohang.html">GIỎ HÀNG (<span id="cart-count"
+                                    style="color: red; font-weight: bold;">0</span>)</a></li>
+                        <li><a href="dangnhap.html" id="user-link">ĐĂNG NHẬP</a></li>
+                        <li><a href="ThemSanPham.html">THÊM SẢN PHẨM</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="container">
+            <div class="product-detail-container" style="margin-top: 30px;display: flex; gap: 30px;">
+                <div class="product-image-section" style="flex: 1;">
+                    <img src="" alt="Ảnh sản phẩm" id="imgChinh"
+                        style="width: 100%; border-radius: 10px; border: 1px solid #eee;height: 400px; object-fit: cover;">
+
+                    <div id="listAnhNho"
+                        style="display: flex; gap: 10px; margin-top: 10px; justify-content: center; flex-wrap: wrap;">
+                    </div>
+                </div>
+
+                <div class="product-info" style="flex: 1;">
+                    <div class="product-header">
+                        <h1 id="tenSP">Tên sản phẩm</h1>
+                        <h2 id="giaSP" style="color: #a67c52;">0 ₫</h2>
+                    </div>
+
+                    <p id="moTa" style="color: #666; line-height: 1.6; margin-top: 20px;"></p>
+
+                    <div class="row" style="margin-top: 30px; align-items: center;">
+                        <label style="margin-right: 10px;">Số lượng:</label>
+                        <input type="number" id="sl_detail" value="1" min="1" class="ddinputso"
+                            style="width: 70px; padding: 10px; border: 1px solid #ccc; text-align: center;">
+
+                        <div id="btn-container" style="display: inline-block; margin-left: 15px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row" style="margin-top: 60px; border-top: 2px solid burlywood; padding-top: 20px;">
+                <h2 style="text-align: center; width: 100%; margin-bottom: 30px;">SẢN PHẨM LIÊN QUAN</h2>
+                <div class="row" id="splq" style="width: 100%;"></div>
+            </div>
+        </div>
+
+        <script src="Js/index.js"></script>
+        <script src="Js/giohang.js"></script>
+        <script src="Js/ctsanpham.js"></script>
+    </section>
+
+    <footer>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">© 2023 Mê Trà.</h3>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">Chính sách giao hàng | Chính sách trả hàng -
+            hoàn tiền | Phương thức thanh toán | Thông tin liên hệ</h3>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,168 @@
+/* Tổng thể trang web */
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    /* Căn giữa ngang */
+    align-items: stretch;
+    /* Căn giữa dọc */
+    min-height: 100vh;
+    /* Chiều cao bằng toàn bộ màn hình */
+    background-image: url('../Img/nen_dangnhap2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* Giữ nền cố định khi cuộn */
+    /* Màu nền nhẹ nhàng */
+    font-family: 'Arial', sans-serif;
+}
+
+/* Header tùy chỉnh */
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 100%;
+    /* Giới hạn độ rộng nội dung nếu muốn, hoặc để 100% */
+    margin: 0 auto;
+    background-color: #2ecc71;
+    padding: 0px;
+}
+
+main {
+
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+header img {
+    height: 100px;
+}
+
+/* Khối bao quanh Form */
+.login-container {
+    background: #e5e5f5;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    /* Giữ form gọn gàng */
+    margin: 0;
+}
+
+/* Footer ở dưới cùng */
+footer {
+    background: rgba(0, 0, 0, 0.7);
+    /* Nền tối để nổi bật chữ bisque */
+    padding: 20px;
+    margin-top: auto;
+    /* Luôn nằm ở đáy trang */
+    width: 100%;
+    margin-top: auto;
+}
+
+footer h3 {
+    font-size: 14px;
+    font-weight: normal;
+    margin: 5px 0;
+}
+
+/* Dọn dẹp form: Xóa các thẻ <br> thừa trong HTML của bạn */
+#frm br {
+    display: none;
+    /* Ẩn các thẻ <br> để dùng gap/margin cho đẹp */
+}
+
+/* Tùy chỉnh Form */
+#frm {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Tùy chỉnh các ô nhập liệu */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #2ecc71;
+    /* Màu xanh khi click vào */
+}
+
+/* Tùy chỉnh checkbox và text đi kèm */
+input[type="checkbox"] {
+    margin: 0;
+    cursor: pointer;
+}
+
+.remember-group {
+    display: flex;
+    align-items: center;
+    /* Căn giữa theo chiều dọc */
+    justify-content: center;
+    /* Căn giữa theo chiều ngang (nếu form của bạn đang căn giữa) */
+    gap: 8px;
+    /* Khoảng cách giữa ô vuông và chữ */
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+/* Nút Login */
+.Login_btn {
+    background-color: #2ecc71;
+    color: white;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.Login_btn:hover {
+    background-color: #27ae60;
+    /* Đậm hơn khi di chuột vào */
+}
+
+/* Phần chữ phía dưới */
+.footer-text {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.footer-text a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.footer-text a:hover {
+    text-decoration: underline;
+}

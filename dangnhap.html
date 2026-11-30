@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<head>
+    <link rel="stylesheet" href="Css/login.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col1"><img src="Img/Logo1.jpg" alt=""></div>
+            </div>
+            <a href="lienhe.html">Bạn cần giúp đỡ?</a>
+        </div>
+    </header>
+    <main>
+        <div class="login-container">
+            <form onsubmit="return onValidate()" action="index.html" id="frm">
+                <h1>Đăng nhập</h1>
+                <input type="text" name="usr" placeholder="Username">
+                <input type="password" name="pwd" placeholder="Password">
+                <label class="remember-group">
+                    <input type="checkbox" name="remember"> Remember Me
+                </label>
+
+                <div>
+                    <input type="submit" value="Login" class="btn float-right Login_btn">
+                </div>
+
+                <p class="footer-text">Chưa có tài khoản?
+                    <a href="dangky.html">Đăng ký ngay</a>
+                </p>
+            </form>
+        </div>
+    </main>
+    
+    <footer>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">© 2023 Mê trà.</h3>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">Chính sách giao hàng | Chính sách trả hàng -
+            hoàn tiền | Phương thức thanh toán | Thông tin liên hệ</h3>
+    </footer>
+    <script src="Js/login.js"></script>
+</body>
+
+
+</html>

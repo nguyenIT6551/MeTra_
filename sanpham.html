@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sản phẩm</title>
+    <link rel="stylesheet" href="Css/index.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="row">
+                <div class="col1"><img src="Img/Logo1.jpg" alt=""></div>
+                <div class="col2">
+                    <ul class="menu">
+                        <li><a href="index.html">TRANG CHỦ</a></li>
+                        <li><a href="sanpham.html">MENU</a></li>
+                        <li><a href="giaohang.html">GIAO HÀNG</a></li>
+                        <li><a href="lienhe.html">LIÊN HỆ</a></li>
+                        <li><a href="#">TIN TỨC</a></li>
+                        <li><a href="giohang.html">
+                                GIỎ HÀNG (<span id="cart-count" style="color: red; font-weight: bold;">0</span>)</a>
+                        </li>
+                        <li><a href="dangnhap.html" id="user-link">ĐĂNG NHẬP</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="container">
+            <div class="row" id="showSP">
+                <div class="col_20">
+                    <ul class="category-menu">
+                        <li onclick="showCategory('Tất cả')">Tất cả sản phẩm</li>
+
+                    </ul>
+                </div>
+                <div class="col_80">
+                    <div class="row" id="product-list">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <script src="Js/index.js"></script>
+    <script src="Js/giohang.js"></script>
+    <script src="Js/ctsanpham.js"></script>
+
+    <footer>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">© 2023 Mê trà.</h3>
+        <h3 style="color: bisque; text-align: center; padding-top: 10px;">Chính sách giao hàng | Chính sách trả hàng -
+            hoàn tiền | Phương thức thanh toán | Thông tin liên hệ</h3>
+    </footer>
+</body>
+
+</html>
